@@ -1,0 +1,20 @@
+.container {
+  text-align: center;
+  margin-top: 50px;
+  background-color:slategray;
+}
+
+input, textarea {
+  display: block;
+  width: 250px;
+  margin: 10px auto;
+  padding: 8px;
+  background-color: lightbrown;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: steelblue;
+  color: white;
+  border: none;
+}
